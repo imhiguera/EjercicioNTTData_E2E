@@ -1,0 +1,41 @@
+CONCLUSIONES DEL EJERCICIO – SAUCEDEMO E2E (Serenity BDD)
+
+1) Enfoque y patrón
+- Se utilizó Serenity BDD con el patrón Screenplay (Tasks/Questions/Targets) para un diseño modular,
+  legible y mantenible. Esto facilita agregar más escenarios y reusar pasos.
+
+2) Estabilidad de la automatización
+- Se priorizó el uso de selectores con atributos “data-test”, más estables que clases/IDs visuales.
+- Se incorporaron esperas explícitas (WaitUntil) antes de interactuar y validar, para evitar falsos negativos.
+- Se evitó depender del “shopping_cart_badge”, que puede tardar en renderizar o quedar fuera del viewport.
+  En su lugar se validan los ítems del carrito por conteo y/o por nombre visible.
+
+3) Flujo E2E validado
+- Autenticación con el usuario estándar.
+- Agregado de dos productos (Backpack, Bike Light).
+- Carrito: verificación de contenido.
+- Checkout: ingreso de datos, continuación.
+- Finalización: verificación del mensaje “THANK YOU FOR YOUR ORDER”.
+
+4) Reportes y trazabilidad
+- Serenity genera un reporte detallado (build/reports/serenity/index.html) con pasos, evidencias y tiempos,
+  lo que facilita la revisión del ejercicio y el análisis de fallos.
+
+5) Hallazgos
+- La UI de Saucedemo puede presentar pequeñas latencias de render. Las esperas explícitas y Scroll
+  reducen la intermitencia.
+- El warning de CDP (Chrome 141 vs Selenium 4.36.0) no impide la ejecución de pruebas WebDriver estándar.
+  Es recomendable actualizar Selenium cuando publique soporte para la versión de CDP correspondiente o
+  usar Chrome for Testing en CI.
+- Ejecutar en headless con una resolución explícita (1920x1080) mejora la estabilidad y reproducibilidad.
+
+6) Posibles mejoras futuras
+- Validar montos, impuestos y total en Checkout Overview.
+- Agregar escenarios negativos (usuario bloqueado, inventario vacío, etc.).
+- Cross-browser (Firefox/Edge) y matrices en CI (GitHub Actions).
+- Datos de prueba externos (CSV/JSON) y Page Objects para páginas secundarias si creciera el alcance.
+- Pruebas paralelas con Serenity y separación por tags (@Tag).
+
+7) Reproducibilidad
+- El proyecto incluye todo lo necesario para ejecutarse con Gradle Wrapper y Java 17 en Windows/macOS/Linux.
+- Los pasos del README permiten reproducir el flujo y abrir el reporte Serenity sin dependencias externas.
