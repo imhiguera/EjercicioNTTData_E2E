@@ -1,41 +1,48 @@
-CONCLUSIONES DEL EJERCICIO – SAUCEDEMO E2E (Serenity BDD)
+EJERCICIO: Prueba E2E SauceDemo con Serenity BDD + Cucumber
+AUTORA: Isabel Higuera
+FECHA: Octubre 2025
 
-1) Enfoque y patrón
-- Se utilizó Serenity BDD con el patrón Screenplay (Tasks/Questions/Targets) para un diseño modular,
-  legible y mantenible. Esto facilita agregar más escenarios y reusar pasos.
+------------------------------------------
+1. OBJETIVO LOGRADO
+------------------------------------------
+Se construyó y ejecutó exitosamente un flujo E2E de compra en SauceDemo utilizando
+Serenity BDD bajo el patrón Screenplay, integrando Cucumber como capa BDD para
+definir el escenario en lenguaje natural y obtener reportes en formato HTML/JSON/XML.
 
-2) Estabilidad de la automatización
-- Se priorizó el uso de selectores con atributos “data-test”, más estables que clases/IDs visuales.
-- Se incorporaron esperas explícitas (WaitUntil) antes de interactuar y validar, para evitar falsos negativos.
-- Se evitó depender del “shopping_cart_badge”, que puede tardar en renderizar o quedar fuera del viewport.
-  En su lugar se validan los ítems del carrito por conteo y/o por nombre visible.
+------------------------------------------
+2. PRINCIPALES LOGROS TÉCNICOS
+------------------------------------------
+- Integración completa de Serenity Screenplay con Cucumber (JUnit 5 Platform).
+- Configuración de reporterio doble: Serenity + Cucumber HTML.
+- Uso de Ensure (Serenity Ensure) para validaciones expresivas.
+- Reutilización de Tasks, Questions y UI locators existentes.
+- Corrección de errores de ejecución (“No BaseStepListener registered”)
+  mediante la inclusión del plugin `io.cucumber.core.plugin.SerenityReporter`.
+- Solución de problemas de dependencias, repositorios y binding SLF4J.
+- Ejecución estable con generación automática de evidencias visuales.
 
-3) Flujo E2E validado
-- Autenticación con el usuario estándar.
-- Agregado de dos productos (Backpack, Bike Light).
-- Carrito: verificación de contenido.
-- Checkout: ingreso de datos, continuación.
-- Finalización: verificación del mensaje “THANK YOU FOR YOUR ORDER”.
+------------------------------------------
+3. RESULTADO FINAL
+------------------------------------------
+El proyecto compila y ejecuta correctamente:
+- Cucumber ejecuta el escenario definido en `compra_e2e.feature`.
+- Serenity genera reportes enriquecidos con capturas por paso.
+- El flujo de compra termina con éxito validando el mensaje “Thank you for your order!”.
 
-4) Reportes y trazabilidad
-- Serenity genera un reporte detallado (build/reports/serenity/index.html) con pasos, evidencias y tiempos,
-  lo que facilita la revisión del ejercicio y el análisis de fallos.
+------------------------------------------
+4. CONCLUSIÓN GENERAL
+------------------------------------------
+El ejercicio demostró la integración efectiva entre BDD y Screenplay,
+fortaleciendo la estructura modular del framework y la trazabilidad
+entre las historias Gherkin y las implementaciones Java.
 
-5) Hallazgos
-- La UI de Saucedemo puede presentar pequeñas latencias de render. Las esperas explícitas y Scroll
-  reducen la intermitencia.
-- El warning de CDP (Chrome 141 vs Selenium 4.36.0) no impide la ejecución de pruebas WebDriver estándar.
-  Es recomendable actualizar Selenium cuando publique soporte para la versión de CDP correspondiente o
-  usar Chrome for Testing en CI.
-- Ejecutar en headless con una resolución explícita (1920x1080) mejora la estabilidad y reproducibilidad.
+Se logró un pipeline reproducible, con reportes visuales, legibles
+y alineados con buenas prácticas QA Automation (Serenity + Cucumber + JUnit 5).
 
-6) Posibles mejoras futuras
-- Validar montos, impuestos y total en Checkout Overview.
-- Agregar escenarios negativos (usuario bloqueado, inventario vacío, etc.).
-- Cross-browser (Firefox/Edge) y matrices en CI (GitHub Actions).
-- Datos de prueba externos (CSV/JSON) y Page Objects para páginas secundarias si creciera el alcance.
-- Pruebas paralelas con Serenity y separación por tags (@Tag).
-
-7) Reproducibilidad
-- El proyecto incluye todo lo necesario para ejecutarse con Gradle Wrapper y Java 17 en Windows/macOS/Linux.
-- Los pasos del README permiten reproducir el flujo y abrir el reporte Serenity sin dependencias externas.
+------------------------------------------
+5. PRÓXIMOS PASOS
+------------------------------------------
+- Extender el proyecto con escenarios negativos (usuario bloqueado, campos vacíos).
+- Incorporar Hooks de configuración común.
+- Integrar ejecución paralela o pipeline CI/CD en GitHub Actions.
+- Agregar validaciones adicionales en el checkout y carrito.

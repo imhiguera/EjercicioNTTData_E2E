@@ -2,16 +2,33 @@ plugins {
     id 'java'
     id 'net.serenity-bdd.serenity-gradle-plugin' version '4.2.34'
 }
-group = 'io.isabel'
-version = '1.2.0'
-repositories { mavenCentral() }
+
+repositories {
+    mavenCentral()
+    gradlePluginPortal()
+}
+
 dependencies {
+    // Serenity
+    testImplementation 'net.serenity-bdd:serenity-core:4.2.34'
     testImplementation 'net.serenity-bdd:serenity-junit5:4.2.34'
     testImplementation 'net.serenity-bdd:serenity-screenplay:4.2.34'
+    testImplementation 'net.serenity-bdd:serenity-screenplay-webdriver:4.2.34'
+    testImplementation 'net.serenity-bdd:serenity-cucumber:4.2.34'
     testImplementation 'net.serenity-bdd:serenity-ensure:4.2.34'
-    testImplementation 'org.seleniumhq.selenium:selenium-java:4.36.0'
-    testRuntimeOnly 'ch.qos.logback:logback-classic:1.5.12'
+
+    // Cucumber
+    testImplementation 'io.cucumber:cucumber-java:7.14.0'
+    testImplementation 'io.cucumber:cucumber-junit-platform-engine:7.14.0'
+
+    // JUnit 5
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+
+    // 🔊 Binding SLF4J (para evitar el warning NOP)
+    testRuntimeOnly 'ch.qos.logback:logback-classic:1.5.6'
 }
-test { useJUnitPlatform(); systemProperty 'junit.jupiter.extensions.autodetection.enabled', 'true' }
-serenity { reports = ["single-page-html"] }
-java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+
+test {
+    useJUnitPlatform()
+    systemProperty "cucumber.publish.quiet", "true"
+}

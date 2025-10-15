@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="47.66" tests="1" skipped="0" failures="1" errors="0" timestamp="2025-10-15T18:55:18.041785200Z">
+<testcase classname="Compra E2E en SauceDemo" name="Flujo de compra completo" time="47.305">
+<failure type="java.lang.NullPointerException" message="No BaseStepListener has been registered - are you running your test using the Serenity runners?">
+<![CDATA[java.lang.NullPointerException: No BaseStepListener has been registered - are you running your test using the Serenity runners?
+	at com.google.common.base.Preconditions.checkNotNull(Preconditions.java:920)
+	at net.thucydides.core.steps.StepEventBus.getBaseStepListener(StepEventBus.java:213)
+	at net.serenitybdd.screenplay.Actor.thisIsAnExceptionBubblingUpFromAPreviousFailure(Actor.java:293)
+	at net.serenitybdd.screenplay.Actor.perform(Actor.java:281)
+	at net.serenitybdd.screenplay.Actor.performWithoutReporting(Actor.java:258)
+	at net.serenitybdd.screenplay.Actor.attemptsTo(Actor.java:213)
+	at net.serenitybdd.screenplay.Actor.attemptsTo(Actor.java:222)
+	at io.isabel.saucedemo.stepdefinitions.CompraSteps.completarCheckout(CompraSteps.java:59)
+	at ✽.completa el checkout con "Isabel" "Higuera" "090101"(file:///C:/Users/USER/Documents/serenity_saucedemo_project/src/test/resources/features/compra_e2e.feature:10)
+]]>
+</failure>
+<system-out><![CDATA[
+Given que Isabel abre la web de SauceDemo...................................passed
+When inicia sesión como "standard_user" con password "secret_sauce".........passed
+And agrega la mochila y la luz de bicicleta al carrito......................passed
+And abre el carrito.........................................................passed
+Then el carrito debe tener 2 items..........................................passed
+When completa el checkout con "Isabel" "Higuera" "090101"...................failed
+And finaliza la compra......................................................skipped
+Then debería ver el mensaje de confirmación "Thank you for your order!".....skipped
+]]></system-out>
+</testcase>
+</testsuite>

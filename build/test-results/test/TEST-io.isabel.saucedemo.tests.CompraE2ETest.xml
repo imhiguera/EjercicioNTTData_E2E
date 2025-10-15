@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="io.isabel.saucedemo.tests.CompraE2ETest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-14T21:39:50" hostname="DESKTOP-1O1UGQ1" time="7.675">
+<testsuite name="io.isabel.saucedemo.tests.CompraE2ETest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-15T19:11:41" hostname="DESKTOP-1O1UGQ1" time="8.687">
   <properties/>
-  <testcase name="flujoCompraCompleto()" classname="io.isabel.saucedemo.tests.CompraE2ETest" time="7.675"/>
-  <system-out><![CDATA[16:39:50.112 [Test worker] DEBUG net.thucydides.core.steps.StepEventBus -- Test suite started for CompraE2ETest in class io.isabel.saucedemo.tests.CompraE2ETest
-16:39:50.112 [Test worker] INFO  -- Test Suite Started: CompraE2ETest
-16:39:50.112 [Test worker] DEBUG net.serenitybdd.junit5.SerenityTestExecutionListener -- Thread[Test worker,5,main] Test started TestIdentifier [uniqueId = [engine:junit-jupiter]/[class:io.isabel.saucedemo.tests.CompraE2ETest]/[method:flujoCompraCompleto()], parentId = [engine:junit-jupiter]/[class:io.isabel.saucedemo.tests.CompraE2ETest], displayName = 'flujoCompraCompleto()', legacyReportingName = 'flujoCompraCompleto()', source = MethodSource [className = 'io.isabel.saucedemo.tests.CompraE2ETest', methodName = 'flujoCompraCompleto', methodParameterTypes = ''], tags = [], type = TEST]
-16:39:50.118 [Test worker] INFO  -- 
+  <testcase name="flujoCompraCompleto()" classname="io.isabel.saucedemo.tests.CompraE2ETest" time="8.687"/>
+  <system-out><![CDATA[14:11:41.602 [Test worker] DEBUG net.thucydides.core.steps.StepEventBus -- Test suite started for CompraE2ETest in class io.isabel.saucedemo.tests.CompraE2ETest
+14:11:41.605 [Test worker] INFO  -- Test Suite Started: CompraE2ETest
+14:11:41.605 [Test worker] DEBUG net.serenitybdd.junit5.SerenityTestExecutionListener -- Thread[Test worker,5,main] Test started TestIdentifier [uniqueId = [engine:junit-jupiter]/[class:io.isabel.saucedemo.tests.CompraE2ETest]/[method:flujoCompraCompleto()], parentId = [engine:junit-jupiter]/[class:io.isabel.saucedemo.tests.CompraE2ETest], displayName = 'flujoCompraCompleto()', legacyReportingName = 'flujoCompraCompleto()', source = MethodSource [className = 'io.isabel.saucedemo.tests.CompraE2ETest', methodName = 'flujoCompraCompleto', methodParameterTypes = ''], tags = [], type = TEST]
+14:11:41.607 [Test worker] INFO  -- 
   _____   ___   ___   _____     ___   _____     _     ___   _____   ___   ___  
  |_   _| | __| / __| |_   _|   / __| |_   _|   /_\   | _ \ |_   _| | __| |   \ 
    | |   | _|  \__ \   | |     \__ \   | |    / _ \  |   /   | |   | _|  | |) |
@@ -13,98 +13,85 @@
 
 flujoCompraCompleto()([engine:junit-jupiter]/[class:io.isabel.saucedemo.tests.CompraE2ETest]/[method:flujoCompraCompleto()])
 --------------------------------------------------------------------------------
-16:39:50.966 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for usuario
-16:39:51.201 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Opening darkroom
-16:39:51.203 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Darkroom processing line starting up
-16:39:51.446 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\fccdb816f2651c367eb0859e885332d94fa92af5c32b8951107455e46728f8d6.png
-16:39:51.462 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: Loguearse.performAs - {0} enters #theTextAsAString into #target
-16:39:51.526 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for usuario
-16:39:51.851 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\04eb2337c2a2dce822221a43629567bf6ac2e8641d69850dc1ae64130fdd6bcf.png
-16:39:51.851 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
-16:39:51.880 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: Loguearse.performAs - {0} enters #theTextAsAString into #target
-16:39:51.893 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for password
-16:39:52.166 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\4cef161b469e497bec8e74ff42ba6ec34e5eaa0ef2db900dca68e729eba6f2e5.png
-16:39:52.167 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
-16:39:52.188 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: Loguearse.performAs - {0} clicks on #target
-16:39:52.193 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for botón login
-16:39:52.620 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\b023bb3c4ec0bdfac11149da9ae4bd27bcfeda3008a261636938d46a23b28ccc.png
-16:39:52.621 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
-16:39:52.637 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for lista de productos
-16:39:52.950 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\b023bb3c4ec0bdfac11149da9ae4bd27bcfeda3008a261636938d46a23b28ccc.png
-16:39:52.952 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompraE2ETest.flujoCompraCompleto - performAs
-16:39:52.978 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Backpack
-16:39:53.050 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Backpack
-16:39:53.244 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\96779ab92f0d9bc5667184a88b5ad3e587264f82deadffbca7bd5357b455e121.png
-16:39:53.245 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: AgregarProducto.performAs - {0} clicks on #target
-16:39:53.251 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Backpack
-16:39:53.561 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\96779ab92f0d9bc5667184a88b5ad3e587264f82deadffbca7bd5357b455e121.png
-16:39:53.561 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
-16:39:53.576 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Bike Light
-16:39:53.618 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Bike Light
-16:39:53.808 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\4cfe3d112e4a206a5fdfd51675885ee1693eb46724b6ad8bdcf4943da5ef573e.png
-16:39:53.809 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: AgregarProducto.performAs - {0} clicks on #target
-16:39:53.813 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Bike Light
-16:39:54.104 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\4cfe3d112e4a206a5fdfd51675885ee1693eb46724b6ad8bdcf4943da5ef573e.png
-16:39:54.104 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
-16:39:54.129 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: performAs
-16:39:54.275 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\4cfe3d112e4a206a5fdfd51675885ee1693eb46724b6ad8bdcf4943da5ef573e.png
-16:39:54.275 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompraE2ETest.flujoCompraCompleto - performAs
-16:39:54.294 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for carrito
-16:39:54.505 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\4cfe3d112e4a206a5fdfd51675885ee1693eb46724b6ad8bdcf4943da5ef573e.png
-16:39:54.506 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: IrAlCarrito.performAs - {0} clicks on #target
-16:39:54.513 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for carrito
-16:39:54.784 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\872dde04d14192c2199a26ac6c9607dd5c7954c039904648355f0cd7b370b894.png
-16:39:54.784 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
-16:39:54.810 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for lista de carrito
-16:39:54.875 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for checkout (cualquiera)
-16:39:54.939 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for checkout (cualquiera)
-16:39:55.113 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\872dde04d14192c2199a26ac6c9607dd5c7954c039904648355f0cd7b370b894.png
-16:39:55.113 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: performAs
-16:39:55.155 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for checkout (cualquiera)
-16:39:55.316 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\872dde04d14192c2199a26ac6c9607dd5c7954c039904648355f0cd7b370b894.png
-16:39:55.317 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} clicks on #target
-16:39:55.324 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for checkout (cualquiera)
-16:39:55.596 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\f28a4e2bd942f91ee5a1574d4e212b8912bb1c05141363eac86a06dc2bd7a165.png
-16:39:55.596 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
-16:39:55.596 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Processing screenshot image in /var/screenshots/screenshot-12946130113477317386
-16:39:55.596 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Saving screenshot to C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\f28a4e2bd942f91ee5a1574d4e212b8912bb1c05141363eac86a06dc2bd7a165.png
-16:39:55.611 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for nombre
-16:39:56.266 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\f28a4e2bd942f91ee5a1574d4e212b8912bb1c05141363eac86a06dc2bd7a165.png
-16:39:56.266 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} enters #theTextAsAString into #target
-16:39:56.281 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for nombre
-16:39:56.551 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\5bc59813df829cbaf90d54f06d5c994dd33b0ae74e3691538659fbdde1b8d724.png
-16:39:56.555 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
-16:39:56.555 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Processing screenshot image in /var/screenshots/screenshot-6661457609740264323
-16:39:56.555 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Saving screenshot to C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\5bc59813df829cbaf90d54f06d5c994dd33b0ae74e3691538659fbdde1b8d724.png
-16:39:56.569 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} enters #theTextAsAString into #target
-16:39:56.580 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for apellido
-16:39:56.836 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\99e90518086ddab130bf91c3bec0ddbbbfa04982fca464eb8fa9cb060b0bcb49.png
-16:39:56.839 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
-16:39:56.839 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Processing screenshot image in /var/screenshots/screenshot-7176512635258513835
-16:39:56.839 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Saving screenshot to C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\99e90518086ddab130bf91c3bec0ddbbbfa04982fca464eb8fa9cb060b0bcb49.png
-16:39:56.851 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} enters #theTextAsAString into #target
-16:39:56.858 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for código postal
-16:39:57.090 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\e003d41e5e16069abbb13bd0236ba851df71ff6e75df24b90fdf645eb4127bea.png
-16:39:57.091 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
-16:39:57.091 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Processing screenshot image in /var/screenshots/screenshot-8658400531724043323
-16:39:57.091 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Saving screenshot to C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\e003d41e5e16069abbb13bd0236ba851df71ff6e75df24b90fdf645eb4127bea.png
-16:39:57.101 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} clicks on #target
-16:39:57.107 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for continuar
-16:39:57.354 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\17d94e0b0c55fbd675f48465d43a60f677e1b78c2f1131ea0b0eb90e58d74849.png
-16:39:57.354 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Processing screenshot image in /var/screenshots/screenshot-3172076597059558576
-16:39:57.354 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
-16:39:57.354 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Saving screenshot to C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\17d94e0b0c55fbd675f48465d43a60f677e1b78c2f1131ea0b0eb90e58d74849.png
-16:39:57.383 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompraE2ETest.flujoCompraCompleto - performAs
-16:39:57.391 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: FinalizarCompra.performAs - {0} clicks on #target
-16:39:57.391 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for finalizar
-16:39:57.635 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\37389034ad38a6030d90676cdf8863d8869febc164fced8e34c1fc595567e082.png
-16:39:57.635 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
-16:39:57.635 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Processing screenshot image in /var/screenshots/screenshot-6092884373863898111
-16:39:57.635 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Saving screenshot to C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\37389034ad38a6030d90676cdf8863d8869febc164fced8e34c1fc595567e082.png
-16:39:57.648 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for mensaje de orden completa
-16:39:57.788 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\37389034ad38a6030d90676cdf8863d8869febc164fced8e34c1fc595567e082.png
-16:39:57.788 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: performAs
-16:39:57.811 [Test worker] INFO  -- 
+14:11:43.107 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for usuario
+14:11:43.293 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Opening darkroom
+14:11:43.293 [Darkroom Processing Line] DEBUG net.serenitybdd.core.photography.DarkroomProcessingLine -- Darkroom processing line starting up
+14:11:44.035 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\fccdb816f2651c367eb0859e885332d94fa92af5c32b8951107455e46728f8d6.png
+14:11:44.043 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: Loguearse.performAs - {0} enters #theTextAsAString into #target
+14:11:44.118 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for usuario
+14:11:44.441 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\04eb2337c2a2dce822221a43629567bf6ac2e8641d69850dc1ae64130fdd6bcf.png
+14:11:44.443 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
+14:11:44.474 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: Loguearse.performAs - {0} enters #theTextAsAString into #target
+14:11:44.488 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for password
+14:11:44.805 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\4cef161b469e497bec8e74ff42ba6ec34e5eaa0ef2db900dca68e729eba6f2e5.png
+14:11:44.805 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
+14:11:44.827 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: Loguearse.performAs - {0} clicks on #target
+14:11:44.834 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for botón login
+14:11:45.215 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\b023bb3c4ec0bdfac11149da9ae4bd27bcfeda3008a261636938d46a23b28ccc.png
+14:11:45.215 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
+14:11:45.233 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for lista de productos
+14:11:45.507 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\b023bb3c4ec0bdfac11149da9ae4bd27bcfeda3008a261636938d46a23b28ccc.png
+14:11:45.507 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompraE2ETest.flujoCompraCompleto - performAs
+14:11:45.549 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Backpack
+14:11:45.618 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Backpack
+14:11:45.800 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\96779ab92f0d9bc5667184a88b5ad3e587264f82deadffbca7bd5357b455e121.png
+14:11:45.801 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: AgregarProducto.performAs - {0} clicks on #target
+14:11:45.811 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Backpack
+14:11:46.145 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\cd6a04df8d8e66d3628fa34a7feb31a1e2a4c76374e8c371bdabf44509b884d3.png
+14:11:46.146 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
+14:11:46.162 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Bike Light
+14:11:46.224 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Bike Light
+14:11:46.411 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\4cfe3d112e4a206a5fdfd51675885ee1693eb46724b6ad8bdcf4943da5ef573e.png
+14:11:46.411 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: AgregarProducto.performAs - {0} clicks on #target
+14:11:46.416 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for add Bike Light
+14:11:46.695 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\972c35d87bdfffc2f67b0d5369d48981e2d4dee214774ae42ed731873be428ed.png
+14:11:46.696 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
+14:11:46.713 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: performAs
+14:11:46.743 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompraE2ETest.flujoCompraCompleto - performAs
+14:11:46.758 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for carrito
+14:11:46.960 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\972c35d87bdfffc2f67b0d5369d48981e2d4dee214774ae42ed731873be428ed.png
+14:11:46.960 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: IrAlCarrito.performAs - {0} clicks on #target
+14:11:46.965 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for carrito
+14:11:47.226 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\0d89c4b4f84e53b90e4b102a98e6a80d22279e5dadbd5dad1d65b33c65c09ff9.png
+14:11:47.227 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
+14:11:47.249 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for lista de carrito
+14:11:47.300 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for checkout (cualquiera)
+14:11:47.354 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for checkout (cualquiera)
+14:11:47.527 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\7f7ba8e6f8052177457f8b816311326c5d9fa16476c6ded33773faf263e8ec52.png
+14:11:47.528 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: performAs
+14:11:47.560 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for checkout (cualquiera)
+14:11:47.743 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\7f7ba8e6f8052177457f8b816311326c5d9fa16476c6ded33773faf263e8ec52.png
+14:11:47.744 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} clicks on #target
+14:11:47.749 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for checkout (cualquiera)
+14:11:48.021 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\e22c0c072352b6e33662e7925aaf49afcd763383b1102eeedf7550e7f1dd230e.png
+14:11:48.021 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
+14:11:48.037 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for nombre
+14:11:48.186 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\e22c0c072352b6e33662e7925aaf49afcd763383b1102eeedf7550e7f1dd230e.png
+14:11:48.186 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} enters #theTextAsAString into #target
+14:11:48.199 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for nombre
+14:11:48.471 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\5f03ade4630de5630aa08c62d00aa85b921dcefc20ea9cb8cce488708861a67d.png
+14:11:48.471 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
+14:11:48.485 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} enters #theTextAsAString into #target
+14:11:48.496 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for apellido
+14:11:48.758 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\6b05cae16489b195f881e408cd773073764e3dc3ca82b5b69e2222e8ce7a5929.png
+14:11:48.760 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
+14:11:48.771 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} enters #theTextAsAString into #target
+14:11:48.781 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for código postal
+14:11:49.026 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\aecd87ed4c55fe21e0574a958d1cc99565a9dba87450cc9531a119e12c8f0586.png
+14:11:49.027 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} enters #theTextAsAString into #target
+14:11:49.043 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompletarCheckout.performAs - {0} clicks on #target
+14:11:49.048 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for continuar
+14:11:49.332 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\0796b8173e1034bbbeb502e498748592e52036dc2f8339b1dfc71b9d8047f734.png
+14:11:49.332 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
+14:11:49.359 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: CompraE2ETest.flujoCompraCompleto - performAs
+14:11:49.373 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STARTING STEP: FinalizarCompra.performAs - {0} clicks on #target
+14:11:49.380 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for finalizar
+14:11:49.628 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\37389034ad38a6030d90676cdf8863d8869febc164fced8e34c1fc595567e082.png
+14:11:49.629 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: {0} clicks on #target
+14:11:49.642 [Test worker] DEBUG net.serenitybdd.screenplay.targets.IFrameSwitcher -- default content already selected for mensaje de orden completa
+14:11:50.294 [Test worker] DEBUG net.serenitybdd.core.photography.Darkroom -- Send negative for processing for C:\Users\USER\Documents\serenity_saucedemo_project\target\site\serenity\37389034ad38a6030d90676cdf8863d8869febc164fced8e34c1fc595567e082.png
+14:11:50.294 [Test worker] DEBUG net.thucydides.core.steps.StepInterceptor -- STEP DONE: performAs
+14:11:50.316 [Test worker] INFO  -- 
   _____   ___   ___   _____     ___     _     ___   ___   ___   ___  
  |_   _| | __| / __| |_   _|   | _ \   /_\   / __| / __| | __| |   \ 
    | |   | _|  \__ \   | |     |  _/  / _ \  \__ \ \__ \ | _|  | |) |
@@ -112,8 +99,9 @@ flujoCompraCompleto()([engine:junit-jupiter]/[class:io.isabel.saucedemo.tests.Co
 
 Flujo compra completo
 ----------------------------------------------------------------------
+14:11:50.675 [Test worker] DEBUG net.thucydides.model.requirements.model.cucumber.CucumberParser -- Loading feature C:\Users\USER\Documents\serenity_saucedemo_project\src\test\resources\features\compra_e2e.feature
 ]]></system-out>
-  <system-err><![CDATA[oct. 14, 2025 4:39:49 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-ADVERTENCIA: Unable to find an exact match for CDP version 141, returning the closest version; found: 140; Please update to a Selenium version that supports CDP version 141
+  <system-err><![CDATA[oct. 15, 2025 2:11:41 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+ADVERTENCIA: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
 ]]></system-err>
 </testsuite>

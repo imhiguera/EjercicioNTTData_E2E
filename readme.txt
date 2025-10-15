@@ -1,108 +1,113 @@
-PROYECTO: EJERCICIO 1. AUTOMATIZACION E2E Saucedemo con Serenity BDD (Screenplay) + JUnit 5 + Gradle
+PROYECTO: Prueba E2E SauceDemo con Serenity BDD, Screenplay y Cucumber
+AUTORA: Isabel Higuera
+FECHA: Octubre 2025
 
-=============================================================
-1) VERSIONES DE TECNOLOGÍAS UTILIZADAS
-=============================================================
-- Java JDK: 17
-- Gradle Wrapper: provisto por el proyecto (Gradle 8.x)
-- Serenity BDD: 4.2.34
-  - serenity-junit5, serenity-screenplay, serenity-ensure
-- Selenium Java: 4.36.0
-- Logback (SLF4J provider): 1.5.12
-- Navegador: Google Chrome (probado con 141.x) / Chrome for Testing
-- SO: Windows 11 / macOS / Linux (cualquiera con JDK 17)
+------------------------------------------
+1. DESCRIPCIÓN
+------------------------------------------
+Este proyecto automatiza el flujo de compra completo en el sitio https://www.saucedemo.com
+utilizando el patrón Screenplay de Serenity BDD, integrando Cucumber para la definición
+de escenarios en lenguaje Gherkin.
 
-NOTA sobre advertencia CDP:
-Si Chrome está en 141 y Selenium aún no mapea CDP 141, verás un WARNING. No afecta la ejecución WebDriver estándar.
-Se puede ignorar o ejecutar con Chrome 140/Chrome for Testing, o actualizar Selenium cuando publique soporte.
+El flujo cubre:
+- Inicio de sesión con usuario estándar.
+- Selección de dos productos ("Backpack" y "Bike Light").
+- Verificación del carrito con los dos items.
+- Finalización de la compra con datos de cliente.
+- Validación del mensaje de confirmación "Thank you for your order!".
 
-=============================================================
-2) PRE-REQUISITOS
-=============================================================
-- Tener instalado Java 17 (JAVA_HOME apuntando a JDK 17).
-- Tener Google Chrome instalado.
-- Permitir que el Gradle Wrapper descargue dependencias en el primer run (internet requerido).
-- IntelliJ IDEA para importar el proyecto Gradle.
+------------------------------------------
+2. TECNOLOGÍAS Y VERSIONES
+------------------------------------------
+- Java JDK 17
+- Gradle 8.x
+- Serenity BDD 4.2.34
+- Serenity Screenplay 4.2.34
+- Serenity Cucumber 4.2.34
+- Cucumber 7.14.0
+- JUnit 5.10.2
+- Selenium WebDriver 4.x
+- ChromeDriver / Google Chrome 133+
+- Logback 1.5.6
 
-=============================================================
-3) CÓMO OBTENER EL PROYECTO
-=============================================================
-- Clonar tu repositorio público donde subas este proyecto.
+------------------------------------------
+3. ESTRUCTURA DEL PROYECTO
+------------------------------------------
+src/test/java/io/isabel/saucedemo/
+ ├── tests/               → Clases JUnit (CompraE2ETest)
+ ├── stepdefinitions/     → Definiciones de pasos Cucumber
+ ├── tasks/               → Acciones del actor (Screenplay)
+ ├── questions/           → Consultas/validaciones (Screenplay)
+ ├── ui/                  → Localizadores de la aplicación
+ └── CucumberTestSuite.java → Runner JUnit Platform para Cucumber
 
-Estructura:
-  /
-  ├─ build.gradle
-  ├─ settings.gradle
-  ├─ serenity.conf
-  └─ src/test/java/io/isabel/saucedemo/...
-     ├─ ui/ (Targets)
-     ├─ tasks/ (Tasks Screenplay)
-     ├─ questions/ (Preguntas Screenplay)
-     └─ tests/ (JUnit 5)
+src/test/resources/
+ ├── features/compra_e2e.feature → Escenario BDD
+ └── junit-platform.properties   → Configuración de Cucumber + Serenity
 
-=============================================================
-4) CONFIGURACIÓN CLAVE (ya incluida)
-=============================================================
-- build.gradle:
-  - Plugin Serenity, dependencias y toolchain Java 17.
-  - Logback como provider de SLF4J.
-- serenity.conf:
-  - Driver: Chrome
-  - Base URL: https://www.saucedemo.com/
-  - Screenshots: FOR_EACH_ACTION (se pueden ajustar).
+------------------------------------------
+4. CONFIGURACIÓN GRADLE
+------------------------------------------
+build.gradle (fragmento principal):
+---------------------------------------------------
+plugins {
+    id 'java'
+    id 'net.serenity-bdd.serenity-gradle-plugin' version '4.2.34'
+}
 
-=============================================================
-5) EJECUCIÓN – PASO A PASO
-=============================================================
-Opción 1 – Desde la terminal
-Windows:
-  gradlew.bat clean test
+repositories {
+    mavenCentral()
+    gradlePluginPortal()
+}
 
-macOS/Linux:
-  ./gradlew clean test
+dependencies {
+    testImplementation 'net.serenity-bdd:serenity-core:4.2.34'
+    testImplementation 'net.serenity-bdd:serenity-junit5:4.2.34'
+    testImplementation 'net.serenity-bdd:serenity-screenplay:4.2.34'
+    testImplementation 'net.serenity-bdd:serenity-screenplay-webdriver:4.2.34'
+    testImplementation 'net.serenity-bdd:serenity-cucumber:4.2.34'
+    testImplementation 'net.serenity-bdd:serenity-ensure:4.2.34'
+    testImplementation 'io.cucumber:cucumber-java:7.14.0'
+    testImplementation 'io.cucumber:cucumber-junit-platform-engine:7.14.0'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'ch.qos.logback:logback-classic:1.5.6'
+}
 
-Opción 2 – Desde IntelliJ IDEA
-- File → Open → Selecciona la carpeta del proyecto
-- IntelliJ detecta Gradle → “Open as Project”
-- Abre la clase de test (p.ej., CompraE2ETest) y ejecuta con el ícono ▶
+test {
+    useJUnitPlatform()
+    systemProperty "cucumber.publish.quiet", "true"
+}
+---------------------------------------------------
 
+------------------------------------------
+5. CÓMO EJECUTAR LAS PRUEBAS
+------------------------------------------
+Desde IntelliJ IDEA:
+  - Abrir la clase: io.isabel.saucedemo.CucumberTestSuite
+  - Clic derecho → Run ‘CucumberTestSuite’
 
-=============================================================
-6) REPORTE SERENITY
-=============================================================
-Al finalizar la ejecución:
-- Abre: build/reports/serenity/index.html
-- Se puede observar pasos, capturas, tiempos y resultados del flujo.
+O desde terminal (recomendado):
+  gradlew clean test aggregate
 
-=============================================================
-7) ESCENARIO AUTOMATIZADO (E2E)
-=============================================================
-- Login con: standard_user / secret_sauce
-- Agregar “Sauce Labs Backpack” y “Sauce Labs Bike Light”
-- Ir al carrito
-- Completar el formulario de checkout (First Name, Last Name, Postal Code)
-- Finalizar la compra y validar: “THANK YOU FOR YOUR ORDER”
+------------------------------------------
+6. REPORTES
+------------------------------------------
+- Reporte Serenity (con capturas y pasos detallados):
+  build/reports/serenity/index.html
 
-Notas de estabilidad implementadas:
-- Selectores con atributos data-test.
-- Esperas explícitas (WaitUntil) + Scroll para asegurar visibilidad.
-- Validación de ítems de carrito por nombres/conteo (no dependemos del badge).
+- Reporte Cucumber puro:
+  build/cucumber/cucumber-html-report.html
+  build/cucumber/cucumber.json
+  build/cucumber/cucumber.xml
 
-=============================================================
-8) PUBLICAR EN GITHUB (opcional)
-=============================================================
-git init
-git add .
-git commit -m "Saucedemo E2E – Serenity BDD"
-git branch -M main
-git remote add origin https://github.com/<tu-usuario>/<tu-repo>.git
-git push -u origin main
+Para abrirlos:
+  - En Windows: doble clic o `start build\reports\serenity\index.html`
+  - En IntelliJ: clic derecho → Open in Browser → Chrome/Edge
 
-=============================================================
-9) TROUBLESHOOTING
-=============================================================
-- CDP warning (Chrome 141): es informativo. Usa headless o Chrome for Testing 140 si molestara.
-- “NoSuchElementException”: revisa que estés en la URL esperada (inventory.html / cart.html / checkout-step-one.html),
-  y aumenta el timeout (20–30s) en WaitUntil si tu red es lenta.
-- Viewport pequeño: usa headless con --window-size=1920,1080 o agrega Scroll.to(elemento).
-- SLF4J “no providers”: resuelto con logback-classic 1.5.12 en testRuntimeOnly.
+------------------------------------------
+7. NOTAS
+------------------------------------------
+✔ El runner usa @Cucumber con configuración en junit-platform.properties.
+✔ El plugin `io.cucumber.core.plugin.SerenityReporter` enlaza Cucumber con Serenity.
+✔ Los tests deben ejecutarse con JUnit Platform (Gradle usaJUnitPlatform()).
+✔ Los reportes se regeneran automáticamente en cada ejecución.
